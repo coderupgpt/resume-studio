@@ -1719,24 +1719,34 @@
           box-shadow: none;
           max-width: none !important;
           width: var(--paper-width, 210mm) !important;
-          min-height: var(--paper-height, 297mm) !important;
+          min-height: 0 !important;
           height: auto !important;
+          max-height: none !important;
           margin: 0;
           padding: 14mm 16mm;
           overflow: visible !important;
-          break-inside: auto;
-          page-break-inside: auto;
+          break-inside: auto !important;
+          page-break-inside: auto !important;
           zoom: 1 !important;
           print-color-adjust: exact;
           -webkit-print-color-adjust: exact;
+        }
+        .resume .r-section,
+        .resume .entry,
+        .resume .entry p,
+        .resume ul {
+          break-inside: auto !important;
+          page-break-inside: auto !important;
+          max-height: none !important;
         }
         .resume .r-section h2 {
           break-after: avoid-page;
           page-break-after: avoid;
         }
-        .resume .entry {
-          break-inside: avoid;
-          page-break-inside: avoid;
+        .resume .entry-top,
+        .resume .entry-meta {
+          break-after: avoid-page;
+          page-break-after: avoid;
         }
         .resume p,
         .resume li {
@@ -2574,9 +2584,9 @@
             </article>
           </div>
           <p class="footer-note">
-            A4 is the default paper size. Longer resumes continue onto extra PDF
-            pages instead of being clipped. Choose “Save as PDF” in the print
-            dialog and enable “Background graphics” for best results.
+            A4 is the default paper size, and longer resumes continue onto
+            additional pages. In the print dialog, choose A4 and Default or 100%
+            scale (not “Fit to page”); enable “Background graphics” for colors.
           </p>
         </section>
       </div>
