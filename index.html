@@ -821,19 +821,19 @@
         overflow: visible;
       }
       .resume h1 {
-        font-size: calc(29px * var(--text-scale, 1));
+        font-size: calc(32px * var(--text-scale, 1));
         line-height: 1.12;
         margin: 0 0 5px;
         color: var(--accent);
         letter-spacing: -0.6px;
       }
       .resume .role {
-        font-size: calc(14px * var(--text-scale, 1));
+        font-size: calc(15px * var(--text-scale, 1));
         color: #687386;
         margin-bottom: 12px;
       }
       .resume .contact {
-        font-size: calc(10px * var(--text-scale, 1));
+        font-size: calc(11px * var(--text-scale, 1));
         color: #5d6675;
         display: flex;
         flex-direction: column;
@@ -895,8 +895,8 @@
         margin: 17px 0;
       }
       .resume .r-section h2 {
-        font-size: calc(12px * var(--text-scale, 1));
-        letter-spacing: 1.4px;
+        font-size: calc(13px * var(--text-scale, 1));
+        letter-spacing: 1.1px;
         text-transform: uppercase;
         color: var(--accent);
         border-bottom: 1px solid var(--accent);
@@ -904,7 +904,7 @@
         margin: 0 0 9px;
       }
       .resume p {
-        font-size: calc(11px * var(--text-scale, 1));
+        font-size: calc(12px * var(--text-scale, 1));
         line-height: 1.55;
         margin: 3px 0;
         color: #343b46;
@@ -916,11 +916,11 @@
         display: flex;
         justify-content: space-between;
         gap: 8px;
-        font-size: calc(11px * var(--text-scale, 1));
+        font-size: calc(12px * var(--text-scale, 1));
         font-weight: 700;
       }
       .resume .entry-meta {
-        font-size: calc(10px * var(--text-scale, 1));
+        font-size: calc(11px * var(--text-scale, 1));
         color: #687386;
         margin: 2px 0;
       }
@@ -929,7 +929,7 @@
         padding-left: 17px;
       }
       .resume li {
-        font-size: calc(10.5px * var(--text-scale, 1));
+        font-size: calc(11.5px * var(--text-scale, 1));
         line-height: 1.5;
         margin: 2px 0;
       }
@@ -939,7 +939,7 @@
         gap: 6px;
       }
       .resume .skills span {
-        font-size: calc(10px * var(--text-scale, 1));
+        font-size: calc(11px * var(--text-scale, 1));
         background: var(--accent2);
         color: var(--accent);
         padding: 4px 8px;
@@ -985,11 +985,8 @@
         padding-left: 36px;
       }
       .resume[data-style="4"] {
-        background: linear-gradient(90deg, var(--accent2) 0 29%, #fff 29%);
-        padding-left: 34px;
-      }
-      .resume[data-style="4"] .r-section h2 {
-        border: 0;
+        padding: 0;
+        background: #fff;
       }
       .resume[data-style="5"] {
         font-family: Georgia, serif;
@@ -1160,6 +1157,97 @@
         );
         padding-left: 58px;
       }
+      .resume[data-style="4"] {
+        padding: 0;
+        border: 0;
+        outline: 0;
+        outline-offset: 0;
+        background: #fff;
+      }
+      .resume[data-style="4"] #resumeContent {
+        display: grid;
+        grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr);
+        align-items: stretch;
+        min-height: var(--paper-height, 297mm);
+        background: #fff;
+      }
+      .resume[data-style="4"] #resumeContent > div.resume-sidebar:first-child {
+        margin: 0;
+        padding: 38px 26px;
+        background: var(--accent);
+        color: #f3f6fa;
+        text-align: left;
+      }
+      .resume[data-style="4"] .resume-sidebar .r-photo-frame {
+        float: none;
+        margin: 0 auto 28px;
+        border-color: rgb(255 255 255 / 45%);
+      }
+      .resume[data-style="4"] #resumeContent > .resume-main {
+        min-width: 0;
+        margin: 0;
+        padding: 42px 38px;
+        text-align: left;
+      }
+      .resume[data-style="4"] .resume-main-header {
+        margin-bottom: 27px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #d6dde5;
+      }
+      .resume[data-style="4"] .resume-main-header h1 {
+        margin: 0 0 5px;
+        color: #0c2b4a;
+        font-size: calc(32px * var(--text-scale, 1));
+      }
+      .resume[data-style="4"] .resume-main-header .role {
+        margin: 0;
+        color: #566579;
+        font-size: calc(15px * var(--text-scale, 1));
+      }
+      .resume[data-style="4"] .resume-sidebar .r-section {
+        margin: 23px 0;
+      }
+      .resume[data-style="4"] .resume-sidebar .r-section h2 {
+        color: #fff;
+        border-bottom-color: rgb(255 255 255 / 55%);
+        font-size: calc(11px * var(--text-scale, 1));
+        letter-spacing: 1px;
+      }
+      .resume[data-style="4"] .resume-sidebar .r-section p,
+      .resume[data-style="4"] .resume-sidebar .r-section li,
+      .resume[data-style="4"] .resume-sidebar .contact {
+        color: #f3f6fa;
+      }
+      .resume[data-style="4"] .resume-sidebar .contact-line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3px 6px;
+        align-items: baseline;
+      }
+      .resume[data-style="4"] .resume-sidebar .contact-line strong,
+      .resume[data-style="4"] .resume-sidebar .contact-icon {
+        color: #fff;
+      }
+      .resume[data-style="4"] .resume-sidebar .contact a {
+        overflow-wrap: anywhere;
+      }
+      .resume[data-style="4"] .resume-sidebar .skills {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .resume[data-style="4"] .resume-sidebar .skills span {
+        color: #fff;
+        background: rgb(255 255 255 / 14%);
+        border-radius: 4px;
+      }
+      .resume[data-style="4"] .resume-main .r-section h2 {
+        color: var(--accent);
+        border-bottom-color: #c6d0dc;
+      }
+      .resume[data-style="4"] .resume-sidebar {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
       .resume [data-editable="true"] {
         cursor: text;
       }
@@ -1318,6 +1406,9 @@
         pointer-events: none;
       }
       .dock-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
         width: min(940px, 100%);
         pointer-events: auto;
       }
@@ -1331,8 +1422,29 @@
         border-radius: 18px;
         box-shadow: 0 16px 48px #18223530;
       }
+      .dock-panel-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 10px;
+      }
+      .dock-panel-title {
+        margin: 0;
+        color: #172033;
+        font-size: 15px;
+      }
+      .dock-panel-close {
+        padding: 6px 11px;
+        border: 1px solid #e1e5ef;
+        background: #fff;
+        color: #344054;
+        font-size: 12px;
+      }
       .dock-panel[hidden],
-      .dock-content[hidden] {
+      .dock-content[hidden],
+      .dock-nav[hidden],
+      .dock-reopen[hidden] {
         display: none !important;
       }
       .dock-content > .panel,
@@ -1345,6 +1457,7 @@
       }
       .dock-nav {
         display: grid;
+        width: 100%;
         grid-template-columns: repeat(7, minmax(0, 1fr));
         gap: 5px;
         padding: 8px;
@@ -1352,6 +1465,18 @@
         border: 1px solid #e1e5ef;
         border-radius: 17px;
         box-shadow: 0 8px 30px #18223524;
+      }
+      .dock-reopen {
+        align-self: flex-end;
+        margin-right: 4px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: #5146e5;
+        color: #fff;
+        box-shadow: 0 8px 24px #18223530;
+      }
+      .dock-reopen:hover {
+        background: #4338ca;
       }
       .dock-tab {
         display: grid;
@@ -1752,6 +1877,14 @@
         .resume li {
           orphans: 3;
           widows: 3;
+        }
+        .resume[data-style="4"] {
+          padding: 0 !important;
+        }
+        .resume[data-style="4"] #resumeContent {
+          min-height: var(--paper-height, 297mm);
+          break-inside: auto;
+          page-break-inside: auto;
         }
         .resume[data-style="8"] {
           padding: 0;
@@ -2594,6 +2727,12 @@
     <aside class="editor-dock" id="editorDock" aria-label="Resume design tools">
       <div class="dock-inner">
         <div class="dock-panel" id="dockPanel" hidden>
+          <div class="dock-panel-header">
+            <h2 class="dock-panel-title" id="dockPanelTitle">Design tools</h2>
+            <button class="dock-panel-close" id="dockPanelClose" type="button">
+              Done
+            </button>
+          </div>
           <div class="dock-content" data-dock-content="templates" hidden></div>
           <div class="dock-content" data-dock-content="style" hidden></div>
           <div class="dock-content" data-dock-content="font" hidden></div>
@@ -2602,7 +2741,7 @@
           <div class="dock-content" data-dock-content="media" hidden></div>
           <div class="dock-content" data-dock-content="export" hidden></div>
         </div>
-        <nav class="dock-nav" aria-label="Design toolbar">
+        <nav class="dock-nav" id="dockNav" aria-label="Design toolbar">
           <button class="dock-tab" type="button" data-dock-tab="templates" aria-selected="false" aria-controls="dockPanel">
             <span class="dock-icon" aria-hidden="true">▤</span><span>Templates</span>
           </button>
@@ -2625,6 +2764,15 @@
             <span class="dock-icon" aria-hidden="true">↓</span><span>Export</span>
           </button>
         </nav>
+        <button
+          class="dock-reopen"
+          id="dockReopen"
+          type="button"
+          aria-controls="dockNav"
+          hidden
+        >
+          Resume tools
+        </button>
       </div>
     </aside>
     <div class="modal-backdrop" id="dashboardModal" hidden>
@@ -2679,7 +2827,7 @@
         restoringEditorHistory = false;
       const customDesign = { accent: "", paper: "", heading: "underline", contactIcons: false };
       const defaultPhotoSettings = {
-        size: 86,
+        size: 108,
         zoom: 100,
         x: 50,
         y: 50,
@@ -2908,7 +3056,11 @@
           .map((s) => `<li>${esc(s)}</li>`)
           .join("");
         const photo =
-          photoData && (galleryTemplate ? selected % 2 === 0 : selected % 2 === 0)
+          photoData &&
+          (activeStyle === 4 ||
+            (galleryTemplate
+              ? galleryTemplate.layout % 2 === 0
+              : selected % 2 === 0))
             ? `<span class="r-photo-frame" data-shape="${photoSettings.shape}" style="width:${photoSettings.size}px;height:${photoSettings.size}px;--photo-zoom:${photoSettings.zoom / 100};--photo-x:${photoSettings.x}%;--photo-y:${photoSettings.y}%"><img class="r-photo" src="${photoData}" alt="Profile photo"></span>`
             : "";
         const personalDetails = [
@@ -2925,10 +3077,39 @@
           .filter(([, value]) => value)
           .map(([label, value]) => `${label}: ${esc(value)}`)
           .join(" · ");
-        const content = `<div class="${activeStyle === 8 ? "banner" : ""}">${photo}<h1>${esc(name)}</h1><div class="role">${esc(role)}</div>${contactLines.length ? `<div class="contact">${contactLines.join("")}</div>` : ""}</div>${activeStyle === 8 ? '<div class="inner">' : ""}
-${section("Profile", `<p>${esc(val("summary") || "Add a concise professional summary to introduce your experience, strengths and career goals.")}</p>`)}
-${section("Experience", exp)}${section("Education", edu)}${section("Selected Projects", pro)}${section("Core Skills", skills ? `<div class="skills">${skills}</div>` : "")}
-${section("Certifications", certs ? `<ul>${certs}</ul>` : "")}${section("Achievements", achievements ? `<ul>${achievements}</ul>` : "")}${section("Languages", val("languages") ? `<p>${esc(val("languages"))}</p>` : "")}${section("Personal details", personalDetails ? `<p>${personalDetails}</p>` : "")}
+        const profileSection = section(
+          activeStyle === 4 ? "About Me" : "Profile",
+          `<p>${esc(val("summary") || "Add a concise professional summary to introduce your experience, strengths and career goals.")}</p>`,
+        );
+        const experienceSection = section("Experience", exp);
+        const educationSection = section("Education", edu);
+        const projectsSection = section("Selected Projects", pro);
+        const skillsSection = section(
+          "Core Skills",
+          skills ? `<div class="skills">${skills}</div>` : "",
+        );
+        const certificationsSection = section(
+          "Certifications",
+          certs ? `<ul>${certs}</ul>` : "",
+        );
+        const achievementsSection = section(
+          "Achievements",
+          achievements ? `<ul>${achievements}</ul>` : "",
+        );
+        const languagesSection = section(
+          "Languages",
+          val("languages") ? `<p>${esc(val("languages"))}</p>` : "",
+        );
+        const personalDetailsSection = section(
+          "Personal details",
+          personalDetails ? `<p>${personalDetails}</p>` : "",
+        );
+        const content =
+          activeStyle === 4
+            ? `<div class="resume-sidebar">${photo}${contactLines.length ? section("Contact", `<div class="contact">${contactLines.join("")}</div>`) : ""}${personalDetailsSection}${profileSection}${skillsSection}${certificationsSection}${languagesSection}</div><div class="resume-main"><header class="resume-main-header"><h1>${esc(name)}</h1><div class="role">${esc(role)}</div></header>${experienceSection}${educationSection}${projectsSection}${achievementsSection}${renderCustomLayers()}</div>`
+            : `<div class="${activeStyle === 8 ? "banner" : ""}">${photo}<h1>${esc(name)}</h1><div class="role">${esc(role)}</div>${contactLines.length ? `<div class="contact">${contactLines.join("")}</div>` : ""}</div>${activeStyle === 8 ? '<div class="inner">' : ""}
+${profileSection}${experienceSection}${educationSection}${projectsSection}${skillsSection}
+${certificationsSection}${achievementsSection}${languagesSection}${personalDetailsSection}
 ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
         $("resumeContent").innerHTML = content;
         const resumeSections =
@@ -2994,9 +3175,12 @@ ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
         const r = $("resume");
         r.dataset.style = String(activeStyle);
         r.dataset.variant = String(galleryTemplate?.variant || 1);
-        const pal = galleryTemplate
-          ? palettes[galleryTemplate.paletteIndex % palettes.length]
-          : palettes[(selected - 1) % palettes.length];
+        const pal =
+          activeStyle === 4
+            ? ["#0c2b4a", "#e9f0f7"]
+            : galleryTemplate
+              ? palettes[galleryTemplate.paletteIndex % palettes.length]
+              : palettes[(selected - 1) % palettes.length];
         const accent = customDesign.accent || pal[0];
         r.style.setProperty("--accent", accent);
         r.style.setProperty("--accent2", pal[1]);
@@ -3813,6 +3997,53 @@ ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
         drawExtraLinkFields();
         ["experience", "education", "projects"].forEach(drawEntryFields);
       }
+      function openDockTab(selectedTab) {
+        const titles = {
+          templates: "Choose a template",
+          style: "Style your resume",
+          font: "Typography",
+          page: "Page & preview",
+          text: "Text editing",
+          media: "Photo & media",
+          export: "Export your resume",
+        };
+        $("dockPanel").hidden = false;
+        $("dockNav").hidden = true;
+        $("dockReopen").hidden = true;
+        $("dockPanelTitle").textContent = titles[selectedTab] || "Design tools";
+        document.querySelectorAll("[data-dock-content]").forEach((panel) => {
+          panel.hidden = panel.dataset.dockContent !== selectedTab;
+        });
+        document.querySelectorAll("[data-dock-tab]").forEach((tab) => {
+          tab.setAttribute(
+            "aria-selected",
+            String(tab.dataset.dockTab === selectedTab),
+          );
+        });
+        $("dockPanel").scrollTop = 0;
+        const firstControl = document
+          .querySelector(`[data-dock-content="${selectedTab}"]`)
+          .querySelector("button, input, select, textarea");
+        (firstControl || $("dockPanelClose")).focus();
+      }
+      function closeEditorDock() {
+        $("dockPanel").hidden = true;
+        $("dockNav").hidden = true;
+        $("dockReopen").hidden = false;
+        document.querySelectorAll("[data-dock-content]").forEach((panel) => {
+          panel.hidden = true;
+        });
+        document.querySelectorAll("[data-dock-tab]").forEach((tab) => {
+          tab.setAttribute("aria-selected", "false");
+        });
+        if (!$("editorScreen").hidden) $("dockReopen").focus();
+      }
+      function reopenEditorDock() {
+        $("dockPanel").hidden = true;
+        $("dockNav").hidden = false;
+        $("dockReopen").hidden = true;
+        $("dockNav").querySelector("button").focus();
+      }
       function initializeEditorDock() {
         const contentFor = (tab) =>
           document.querySelector(`[data-dock-content="${tab}"]`);
@@ -3877,29 +4108,24 @@ ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
 
         document.querySelectorAll("[data-dock-tab]").forEach((button) => {
           button.addEventListener("click", () => {
-            const isCurrent = button.getAttribute("aria-selected") === "true";
-            const selectedTab = isCurrent ? "" : button.dataset.dockTab;
-            $("dockPanel").hidden = !selectedTab;
-            document.querySelectorAll("[data-dock-content]").forEach((panel) => {
-              panel.hidden = panel.dataset.dockContent !== selectedTab;
-            });
-            document.querySelectorAll("[data-dock-tab]").forEach((tab) => {
-              tab.setAttribute(
-                "aria-selected",
-                String(tab.dataset.dockTab === selectedTab),
-              );
-            });
+            openDockTab(button.dataset.dockTab);
+          });
+        });
+        $("dockPanelClose").addEventListener("click", closeEditorDock);
+        $("dockReopen").addEventListener("click", reopenEditorDock);
+        document.querySelectorAll("[data-dock-content]").forEach((panel) => {
+          panel.addEventListener("change", (event) => {
+            if (event.target.matches("input, select, textarea")) {
+              closeEditorDock();
+            }
+          });
+          panel.addEventListener("click", (event) => {
+            if (event.target.closest("button")) closeEditorDock();
           });
         });
         document.addEventListener("keydown", (event) => {
           if (event.key === "Escape") {
-            $("dockPanel").hidden = true;
-            document.querySelectorAll("[data-dock-content]").forEach((panel) => {
-              panel.hidden = true;
-            });
-            document.querySelectorAll("[data-dock-tab]").forEach((tab) => {
-              tab.setAttribute("aria-selected", "false");
-            });
+            closeEditorDock();
             closeDashboard();
           }
         });
@@ -3939,16 +4165,7 @@ ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
         openDashboard();
       }
       function openTemplateDock() {
-        $("dockPanel").hidden = false;
-        document.querySelectorAll("[data-dock-content]").forEach((panel) => {
-          panel.hidden = panel.dataset.dockContent !== "templates";
-        });
-        document.querySelectorAll("[data-dock-tab]").forEach((tab) => {
-          tab.setAttribute(
-            "aria-selected",
-            String(tab.dataset.dockTab === "templates"),
-          );
-        });
+        openDockTab("templates");
       }
       function openHomeTemplates() {
         showEditor();
@@ -3957,7 +4174,7 @@ ${renderCustomLayers()}${activeStyle === 8 ? "</div>" : ""}`;
       function openResumeTemplate(layout) {
         showEditor();
         choose(layout);
-        openTemplateDock();
+        closeEditorDock();
       }
       function startNewResume() {
         createNewProject(true);
